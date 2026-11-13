@@ -13,14 +13,13 @@ How does living organization arise, and what can be constructed? Historical orig
 - **RNA world** - Proposes an early stage in which RNA supplies both inherited information and catalysis, before DNA genomes and protein enzymes. Catalytic RNA motivates the scenario; the historical pathway requires additional chemical evidence. [Gilbert 1986](<https://doi.org/10.1038/319618a0> "Origin of life: The RNA world; Nature").
 - **Surface metabolism** - Proposes autocatalytic chemistry on mineral surfaces before enzymes or templates. Pyrite formation supplies both a binding surface and energy for carbon fixation; the proposed sequence leads from surface networks toward cells and genetics. [Wächtershäuser 1988](<https://doi.org/10.1128/mr.52.4.452-484.1988> "Before enzymes and templates: theory of surface metabolism; Microbiol. Rev.").
 
+## Cell-free metabolism
+
+- **CETCH** - A 17-enzyme system fixes CO2 into glyoxylate outside cells. Cofactor regeneration, peroxide protection and enzymes that repair side products keep the cycle running. Malate formation measures fixation after adding acetyl-CoA. [Schwander et al. 2016](<https://doi.org/10.1126/science.aah5237> "A synthetic pathway for the fixation of carbon dioxide in vitro; Science").
+
 ## Autonomy and viability
 
-- **Autopoiesis** - Defines a system through a network of processes that produces its components and maintains the unity they constitute. Varela, Maturana and Uribe illustrate this account of organization with a computational model. [Varela et al. 1974](<https://doi.org/10.1016/0303-2647(74)90031-8> "Autopoiesis: The organization of living systems, its characterization and a model; Biosystems").
-- **Kinetic proofreading** - Fuel-driven reactions let enzymes reject incorrect substrates at successive steps. Hopfield's kinetic model reduces biosynthetic errors beyond equilibrium discrimination, connecting energy consumption to molecular accuracy. [Hopfield 1974](<https://pmc.ncbi.nlm.nih.gov/articles/PMC434344/> "Kinetic Proofreading: A New Mechanism for Reducing Errors in Biosynthetic Processes Requiring High Specificity; PNAS").
-- **Autocatalytic sets** - A theoretical reaction network lets molecules catalyze one another's formation. Increasing molecular diversity makes collectively catalytic subsets likely under the model's random-catalysis assumptions. [Kauffman 1986](<https://doi.org/10.1016/S0022-5193(86)80047-9> "Autocatalytic sets of proteins; J. Theor. Biol.").
-- **Closure of constraints** - Models biological organization as constraints that channel processes which maintain other constraints in the system. Organizational closure permits exchange of matter and energy with the environment. [Montévil and Mossio 2015](<https://montevil.org/publications/articles/2015-mm-organisation-closure-constraints/> "Biological organisation as closure of constraints; J. Theor. Biol.").
-- **Information and viability** - Intervenes on system-environment correlations to identify information contributing to a chosen viability measure. The result depends on that measure, system boundary and timescale; [low entropy need not imply continued life](https://hyperorganism.github.io/recognizing-life/#definitions-and-organizational-criteria). [Kolchinsky and Wolpert 2018](<https://arxiv.org/abs/1806.08053v3> "Semantic information, autonomous agency and non-equilibrium statistical physics; Interface Focus").
-- **Antithetic integral feedback** - In engineered E. coli, binding regulators implement integral feedback. Feedback circuits restore mean protein levels after induced degradation and maintain growth after cooling from 37 to 30 C, unlike open-loop controls. [Aoki et al. 2019](<https://doi.org/10.1038/s41586-019-1321-1> "A universal biomolecular integral feedback controller for robust perfect adaptation; Nature").
+- [Viability](https://hyperorganism.github.io/viability/) - Self-maintenance, regulation, aging and renewal.
 
 ## Compartments and heredity
 
@@ -40,12 +39,12 @@ How does living organization arise, and what can be constructed? Historical orig
     - **Evolution of a minimal cell** - The 493-gene JCVI-syn3B initially has reduced fitness. Over about 2,000 generations of laboratory serial passage, evolved cells recover effectively all of the measured deficit. This tests adaptation under the supplied growth regime. [Moger-Reischer et al. 2023](<https://www.nature.com/articles/s41586-023-06288-x> "Evolution of a minimal cell; Nature").
 - **Xenobots** - Evolutionary search designs cell arrangements for locomotion; selected designs are manually built from frog embryonic skin and heart cells. Physical trials test transfer of simulated morphology and behavior into living tissue. [Kriegman et al. 2020](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6994979/> "A scalable pipeline for designing reconfigurable organisms; PNAS"); [code](<https://github.com/skriegman/reconfigurable_organisms>).
 - **Anthrobots** - Cultured adult human airway cells self-organize into cilia-driven motile constructs. Fused assemblies placed across scratches in neuronal monolayers promoted local closure where they maintained contact with both sides. [Gumuskaya et al. 2024](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10811512/> "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells; Advanced Science").
+- **DIALECT** - DNA strand displacement releases protein ligands from synthetic cells to activate engineered mammalian receptors. Two sender types produce an AND-like response in HEK293T cells, tested in protective culture medium. [Lentjes et al. 2026](<https://www.biorxiv.org/content/10.64898/2026.11.06.764853v1> "DIALECT: DNA-Programmable Synthetic Cells Communicate with Mammalian Cells through Synthetic Receptors; bioRxiv").
 
 ## Open questions
 
 - Can information-bearing replication and energy-driven reaction networks be coupled under compatible chemistry, without externally scheduling each step?
 - Which constructions couple component production, boundary maintenance and heritable reproduction, and which stages still require scheduled intervention?
-- Which viability measures distinguish continued organization from persistent shape or low entropy alone?
 
 ## Related topics
 
@@ -56,3 +55,4 @@ How does living organization arise, and what can be constructed? Historical orig
 - [Experimental ecologies](https://hyperorganism.github.io/collective-life/#ecological-organization) - Yeast cross-feeding and interacting RNA replicators test how dependence develops between lineages.
 - [Recognizing Life](https://hyperorganism.github.io/recognizing-life/)
 - [Biohybrid Systems](https://hyperorganism.github.io/biohybrid-systems/)
+- [Engineered Food](https://hyperorganism.github.io/engineered-food/) - Cell-free pathways and engineered cultures reconstruct nutrient production outside whole crops and livestock.
